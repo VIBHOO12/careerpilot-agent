@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+:root{
+
+--bg:#0B1215;
+
+--sidebar:#10191D;
+
+--card:#1B2A2F;
+
+--primary:#CEF29D;
+
+--secondary:#7FD1AE;
+
+--accent:#F6C177;
+
+--text:#F4F7F5;
+
+--muted:#9DAFB0;
+
+--border:#2A3A3F;
+
+--danger:#FF7A7A;
+
+--success:#5EE6A5;
+
+}
