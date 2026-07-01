@@ -1,5 +1,5 @@
 const Interview = () => {
-  return <h1>Interview</h1>;
+  return <h2>Interview</h2>;
 };
 
 export default Interview;
